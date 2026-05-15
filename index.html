@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trần Yến Phi - Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Background blurs -->
+  <div class="bg-blur-top"></div>
+  <div class="bg-blur-bottom"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-brand">YẾN PHI</a>
+      <div class="nav-links">
+        <a href="#about" class="nav-link">Tôi là...</a>
+        <a href="#journey" class="nav-link">Hành trình</a>
+        <a href="#projects" class="nav-link">Dự án</a>
+        <a href="#contact" class="nav-btn">Liên hệ</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Home Section -->
+    <section id="home" class="home-section container">
+      <div class="home-text fade-up">
+        <p class="home-badge">
+          <i data-lucide="sparkles" class="icon-sm"></i> Portfolio Landing Page
+        </p>
+        <h1 class="home-title">01. Tôi là...</h1>
+        <p class="home-desc">
+          Tôi là <strong>Trần Yến Phi</strong>. Tôi yêu thích công việc <strong>lên ý tưởng nội dung, lập kế hoạch truyền thông</strong> và không ngại thử sức ở nhiều vị trí trong ngành.
+        </p>
+        <div class="home-tags">
+          <span class="tag">Content Creator</span>
+          <span class="tag">Event Planner</span>
+          <span class="tag">Marketing Executive</span>
+        </div>
+      </div>
+      <div class="home-image-container fade-up delay-1">
+        <div class="avatar-bg"></div>
+        <div class="avatar-card">
+          <img src="public/profile-img.jpg" alt="Profile portrait" class="avatar-img">
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="container py-14">
+      <div class="framed-grid">
+        <div class="framed-card fade-up">
+          <h4 class="framed-card-title">Tổng quan</h4>
+          <div class="framed-card-content text-lg">
+            <p>Tôi là <strong>Trần Yến Phi</strong>. Tôi yêu thích công việc <strong>lên ý tưởng nội dung, lập kế hoạch truyền thông</strong> và không ngại thử sức ở mọi vị trí trong ngành. Tôi có thể hợp tác trong hai môi trường quốc tế và trong nước với trình độ <strong>Tiếng Anh cấp B2</strong>.</p>
+          </div>
+        </div>
+
+        <div class="framed-card fade-up delay-1">
+          <h4 class="framed-card-title">Chứng chỉ</h4>
+          <div class="framed-card-content">
+            <ul class="styled-list">
+              <li>IELTS 6.0</li>
+              <li>MC cơ bản cấp bởi Nhà Văn hóa Thanh niên</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="framed-card fade-up">
+          <h4 class="framed-card-title">Kỹ năng</h4>
+          <div class="framed-card-content">
+            <ul class="styled-list space-y-4">
+              <li>
+                <span>Tôi có thể <strong>sử dụng cơ bản</strong> các phần mềm:</span>
+                <div class="software-icons" style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                  <a href="https://canva.com" target="_blank" class="software-btn" title="Canva">
+                    <svg viewBox="0 0 24 24" width="24" height="24" style="color: #00C4CC"><path fill="currentColor" d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12s12-5.373 12-12S18.627 0 12 0M6.962 7.68c.754 0 1.337.549 1.405 1.2c.069.583-.171 1.097-.822 1.406c-.343.171-.48.172-.549.069c-.034-.069 0-.137.069-.206c.617-.514.617-.926.548-1.508c-.034-.378-.308-.618-.583-.618c-1.2 0-2.914 2.674-2.674 4.629c.103.754.549 1.646 1.509 1.646c.308 0 .65-.103.96-.24c.5-.264.799-.47 1.097-.8c-.073-.885.704-2.046 1.851-2.046c.515 0 .926.205.96.583c.068.514-.377.582-.514.582s-.378-.034-.378-.17c-.034-.138.309-.07.275-.378c-.035-.206-.24-.274-.446-.274c-.72 0-1.131.994-1.029 1.611c.035.275.172.549.447.549c.205 0 .514-.31.617-.755c.068-.308.343-.514.583-.514c.102 0 .17.034.205.171v.138c-.034.137-.137.548-.102.651c0 .069.034.171.17.171c.092 0 .436-.18.777-.459c.117-.59.253-1.298.253-1.357c.034-.24.137-.48.617-.48c.103 0 .171.034.205.171v.138l-.136.617c.445-.583 1.097-.994 1.508-.994c.172 0 .309.102.309.274c0 .103 0 .274-.069.446c-.137.377-.309.96-.412 1.474c0 .137.035.274.207.274s.685-.206 1.096-.754l.007-.004c-.002-.068-.007-.134-.007-.202c0-.411.035-.754.104-.994c.068-.274.411-.514.617-.514c.103 0 .205.069.205.171c0 .035 0 .103-.034.137c-.137.446-.24.857-.24 1.269c0 .24.034.582.102.788c0 .034.035.069.07.069c.068 0 .548-.445.89-1.028c-.308-.206-.48-.549-.48-.96c0-.72.446-1.097.858-1.097c.343 0 .617.24.617.72c0 .308-.103.65-.274.96h.102a.77.77 0 0 0 .584-.24a.3.3 0 0 1 .134-.117c.335-.425.83-.74 1.41-.74c.48 0 .924.205.959.582c.068.515-.378.618-.515.618l-.002-.002c-.138 0-.377-.035-.377-.172s.309-.068.274-.376c-.034-.206-.24-.275-.446-.275c-.686 0-1.13.891-1.028 1.611c.034.275.171.583.445.583c.206 0 .515-.308.652-.754c.068-.274.343-.514.583-.514c.103 0 .17.034.205.171c0 .069 0 .206-.137.652c-.17.308-.171.48-.137.617c.034.274.171.48.309.583c.034.034.068.102.068.102c0 .069-.034.138-.137.138c-.034 0-.068 0-.103-.035c-.514-.205-.72-.548-.789-.891c-.205.24-.445.377-.72.377c-.445 0-.89-.411-.96-.926a1.6 1.6 0 0 1 .075-.649c-.203.13-.422.203-.623.203h-.17c-.447.652-.927 1.098-1.27 1.303a.9.9 0 0 1-.377.104c-.068 0-.171-.035-.205-.104c-.095-.152-.156-.392-.193-.667c-.481.527-1.145.805-1.453.805c-.343 0-.548-.206-.582-.55v-.376c.102-.754.377-1.2.377-1.337a.074.074 0 0 0-.069-.07c-.24 0-1.028.824-1.166 1.373l-.103.445c-.068.309-.377.515-.582.515c-.103 0-.172-.035-.206-.172v-.137l.046-.233c-.435.31-.87.508-1.075.508c-.308 0-.48-.172-.514-.412c-.206.274-.445.412-.754.412c-.352 0-.696-.24-.862-.593c-.244.275-.523.553-.852.764c-.48.309-1.028.549-1.68.549c-.582 0-1.097-.309-1.371-.583c-.412-.377-.651-.96-.686-1.509c-.205-1.68.823-3.84 2.4-4.8c.378-.205.755-.343 1.132-.343m9.77 3.291c-.104 0-.172.172-.172.343c0 .274.137.583.309.755a1.7 1.7 0 0 0 .102-.583c0-.343-.137-.515-.24-.515z"/></svg>
+                  </a>
+                  <a href="https://capcut.com" target="_blank" class="software-btn" title="CapCut">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="color: #000000"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.998 12L2 16c0 1.886 0 2.328.586 2.914S4.114 19.5 6 19.5h8c1.886 0 2.828 0 3.414-.586S18 17.886 18 16m-8.002-4l11.998-6M9.998 12L2 8c0-1.386 0-2.328.586-2.914S4.114 4.5 6 4.5h8c1.886 0 2.828 0 3.414.586S18 6.614 18 8m-8.002 4l11.998 6"/></svg>
+                  </a>
+                  <a href="https://adobe.com/illustrator" target="_blank" class="software-btn" title="Adobe Illustrator">
+                    <svg viewBox="0 0 24 24" width="24" height="24" style="color: #FF9A00"><path fill="currentColor" d="M10.53 10.73c-.1-.31-.19-.61-.29-.92s-.19-.6-.27-.89c-.08-.28-.15-.54-.22-.78h-.02c-.09.43-.2.86-.34 1.29c-.15.48-.3.98-.46 1.48c-.14.51-.29.98-.44 1.4h2.54c-.06-.211-.14-.46-.23-.721c-.09-.269-.18-.559-.27-.859M19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3M14.7 16.83h-2.091c-.069.01-.139-.04-.159-.11l-.82-2.38H7.91l-.76 2.35c-.02.09-.1.15-.19.141H5.08c-.11 0-.14-.061-.11-.18L8.19 7.38c.03-.1.06-.21.1-.33c.04-.21.06-.43.06-.65c-.01-.05.03-.1.08-.11h2.59c.08 0 .12.03.13.08l3.65 10.3c.03.109 0 .16-.1.16m3.4-.15c0 .11-.039.16-.129.16H16.01c-.1 0-.15-.061-.15-.16v-7.7c0-.1.041-.14.131-.14h1.98c.09 0 .129.05.129.14zm-.209-9.03a1.18 1.18 0 0 1-.911.35c-.33.01-.65-.12-.891-.35a1.3 1.3 0 0 1-.34-.92c-.01-.34.12-.66.359-.89c.242-.23.562-.35.892-.35c.391 0 .689.12.91.35c.22.24.34.56.33.89c.01.34-.11.67-.349.92"/></svg>
+                  </a>
+                  <a href="https://adobe.com/premiere" target="_blank" class="software-btn" title="Adobe Premiere Pro">
+                    <svg viewBox="0 0 24 24" width="24" height="24" style="color: #9999FF"><path fill="currentColor" d="M10.15 8.42a2.9 2.9 0 0 0-1.18-.2a14 14 0 0 0-1.09.02v3.36l.39.02h.53c.39 0 .78-.06 1.15-.18c.32-.09.6-.28.82-.53c.21-.25.31-.59.31-1.03a1.45 1.45 0 0 0-.93-1.46M19.75.3H4.25A4.25 4.25 0 0 0 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3m-7.09 11.65c-.4.56-.96.98-1.61 1.22c-.68.25-1.43.34-2.25.34l-.5-.01l-.43-.01v3.21a.12.12 0 0 1-.11.14H5.82c-.08 0-.12-.04-.12-.13V6.42c0-.07.03-.11.1-.11l.56-.01l.76-.02l.87-.02l.91-.01c.82 0 1.5.1 2.06.31c.5.17.96.45 1.34.82c.32.32.57.71.73 1.14c.15.42.23.85.23 1.3q0 1.29-.6 2.13m6.82-3.15v1.95c0 .08-.05.11-.16.11a4.35 4.35 0 0 0-1.92.37c-.19.09-.37.21-.51.37v5.1c0 .1-.04.14-.13.14h-1.97a.14.14 0 0 1-.16-.12v-5.58l-.01-.75l-.02-.78c0-.23-.02-.45-.04-.68a.1.1 0 0 1 .07-.11h1.78c.1 0 .18.07.2.16a3 3 0 0 1 .13.92c.3-.35.67-.64 1.08-.86a3.1 3.1 0 0 1 1.52-.39c.07-.01.13.04.14.11z"/></svg>
+                  </a>
+                </div>
+              </li>
+              <li>Giao tiếp</li>
+              <li>Tin học văn phòng</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="framed-card fade-up delay-1">
+          <h4 class="framed-card-title">Mục tiêu</h4>
+          <div class="framed-card-content">
+            <ul class="styled-list">
+              <li>Content Creator</li>
+              <li>Event Planner</li>
+              <li>Marketing Executive</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Keywords Section -->
+    <section class="container py-16">
+      <h2 class="section-title fade-up text-center">Một vài từ khóa</h2>
+      <div class="keywords-grid">
+        <div class="keyword-card fade-up">
+          <h3>#Cộng đồng</h3>
+          <p>Là người hòa đồng, thân thiện, yêu thích những hoạt động hướng đến cộng đồng.</p>
+        </div>
+        <div class="keyword-card fade-up delay-1">
+          <h3>#Giao tiếp</h3>
+          <p>Là người hướng ngoại, thích giao tiếp với mọi người. Tôi có khả năng nói chuyện trước công chúng và có kinh nghiệm làm MC một vài sự kiện tại trường.</p>
+        </div>
+        <div class="keyword-card fade-up delay-2">
+          <h3>#Linh hoạt</h3>
+          <p>Tôi không cho phép bản thân bị giới hạn bởi một vị trí nào nên tôi không ngừng thử sức mình với nhiều vai trò khác nhau.</p>
+        </div>
+        <div class="keyword-card fade-up delay-3">
+          <h3>#Độc bản</h3>
+          <p>Tôi luôn ghi nhớ câu nói: “Sinh ra là một nguyên bản thì đừng chết như một phiên bản”. Và trong chính những dự án của mình, tôi luôn hướng đến sự độc đáo và khác biệt trong thành quả chứ không chỉ là sự hoàn hảo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journey Banner -->
+    <section id="journey" class="journey-banner">
+      <div class="container fade-up">
+        <p class="journey-subtitle">02. Hành trình của tôi</p>
+        <h2 class="journey-title">Những dự án tôi đã tham gia</h2>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+      <div class="container space-y-10">
+        
+        <!-- TIẾP NHỊP SONG LANG -->
+        <div class="project-card fade-up">
+          <div class="project-header">
+            <div class="project-info">
+              <p class="subtitle">Dự án truyền thông</p>
+              <p class="description">
+                “Tiếp nhịp Song Lang” được thành lập với mong muốn <strong>mang cải lương đến gần hơn với thế hệ trẻ GenZ</strong>, góp phần vào việc <strong>bảo tồn nghệ thuật văn hóa dân tộc</strong>. Thông qua những hoạt động truyền thông, giao lưu workshop, dự án đã có những bước phát triển đáng kể.
+              </p>
+            </div>
+            <div class="project-title-container">
+              <h3 class="project-title">Tiếp Nhịp<br>Song Lang</h3>
+            </div>
+          </div>
+
+          <div class="media-grid mt-10">
+            <div class="media-placeholder">
+              <div class="media-box">
+                <video src="public/TNSL.mp4" alt="Video phỏng vấn giới trẻ về cải lương" class="media-img" controls></video>
+              </div>
+              <div class="media-caption">Video phỏng vấn giới trẻ về cải lương</div>
+            </div>
+            <div class="media-placeholder">
+              <div class="media-box">
+                <img src="public/workshop-thanh-cong.jpg" alt="Buổi workshop diễn ra thành công" class="media-img">
+              </div>
+              <div class="media-caption">Buổi workshop diễn ra thành công</div>
+            </div>
+          </div>
+
+          <div class="framed-grid mt-10">
+            <div class="framed-card">
+              <h4 class="framed-card-title">Bối cảnh</h4>
+              <div class="framed-card-content">
+                <ul class="styled-list">
+                  <li>Dự án nằm trong học phần <strong>Truyền thông Đại chúng</strong></li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="framed-card">
+              <h4 class="framed-card-title">Vấn đề</h4>
+              <div class="framed-card-content">
+                <ul class="styled-list">
+                  <li>Chưa tìm được <strong>hoạt động phù hợp</strong> để thu hút các bạn trẻ chủ động tìm hiểu về cải lương</li>
+                  <li>Gặp vấn đề trong việc tìm <strong>đại sứ truyền thông</strong></li>
+                  <li>Gặp khó khăn về <strong>kinh phí</strong></li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="framed-card">
+              <h4 class="framed-card-title">Vị trí</h4>
+              <div class="framed-card-content">
+                <ul class="styled-list">
+                  <li><strong>Content Creator:</strong> làm kịch bản cho các bài đăng trên fanpage</li>
+                  <li><strong>Project Manager:</strong> xây dựng timeline cho dự án và kịch bản workshop</li>
+                  <li><strong>ER đối ngoại:</strong> thực hiện proposal và liên hệ nhà tài trợ</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="framed-card">
+              <h4 class="framed-card-title">Giải pháp</h4>
+              <div class="framed-card-content">
+                <ul class="styled-list">
+                  <li>Đề xuất hình thức <strong>workshop 3 trong 1</strong></li>
+                  <li>Tìm kiếm và liên hệ với <strong>Gánh hát Thiên Lý</strong></li>
+                  <li><strong>Liên hệ tài trợ</strong></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="action-btn-container mt-8">
+            <a href="#" class="action-btn">Link booklet <i data-lucide="external-link" class="icon-sm ml-2"></i></a>
+          </div>
+
+          <div class="results-grid mt-12" style="align-items: stretch; row-gap: 3rem;">
+            <!-- Hàng 1: Kết quả & Stats Card -->
+            <div class="result-text-block">
+              <h4 class="highlight-title" style="margin-bottom: 1.5rem; display: block; width: fit-content;">Kết quả</h4>
+              <ul class="styled-list space-y-3">
+                <li>Buổi workshop <strong>diễn ra thành công</strong> và <strong>hoàn lại được vốn</strong></li>
+                <li>Đáp ứng được <strong>nhu cầu lẫn thị hiếu</strong> của các bạn tham gia buổi workshop</li>
+              </ul>
+            </div>
+
+            <div class="stats-card">
+              <div class="stats-header">
+                <div class="stats-header-info">
+                  <h5 class="stats-title">Tổng quan về Trang</h5>
+                  <p class="stats-subtitle">Người theo dõi: 316</p>
+                  <p class="stats-subtitle">28 ngày qua</p>
+                </div>
+              </div>
+              <div class="stats-grid">
+                <div class="stat-box">
+                  <div class="stat-label">
+                    <i data-lucide="globe" class="icon-sm text-gray"></i> 
+                    <span>Số người bài viết tiếp cận</span>
+                    <i data-lucide="info" class="icon-xs text-gray ml-auto"></i>
+                  </div>
+                  <div class="stat-value">4.324</div>
+                </div>
+                <div class="stat-box">
+                  <div class="stat-label">
+                    <i data-lucide="users" class="icon-sm text-gray"></i> 
+                    <span>Lượt tương tác với bài viết</span>
+                    <i data-lucide="info" class="icon-xs text-gray ml-auto"></i>
+                  </div>
+                  <div class="stat-value">3.340</div>
+                </div>
+                <div class="stat-box">
+                  <div class="stat-label">
+                    <i data-lucide="thumbs-up" class="icon-sm text-gray"></i> 
+                    <span>Lượt thích Trang mới</span>
+                    <i data-lucide="info" class="icon-xs text-gray ml-auto"></i>
+                  </div>
+                  <div class="stat-value">158</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hàng 2: Bài học & Video -->
+            <div class="result-text-block">
+              <h4 class="highlight-title" style="margin-bottom: 1.5rem; display: block; width: fit-content;">Bài học</h4>
+              <ul class="styled-list space-y-3">
+                <li><strong>Tự học được cách vận hành và quản lý</strong> một dự án chuyên môn cùng 4 thành viên khác</li>
+              </ul>
+            </div>
+
+            <div class="media-placeholder" style="max-width: none;">
+              <div class="media-box" style="height: 320px;">
+                <video src="public/IMG_7217.MOV" class="media-img" controls></video>
+              </div>
+              <div class="media-caption">Video workshop</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- EVERON -->
+        <div class="project-card fade-up">
+          <div class="project-header">
+            <div class="project-info">
+              <p class="description">
+                Tham gia cuộc thi <strong>“Xây dựng chiến lược IMC quảng bá sản phẩm Everon cho Công ty Everpia”</strong>, đồng thời triển khai kế hoạch thu thập và <strong>nghiên cứu thị trường</strong>, từ đó đề xuất <strong>các chiến lược</strong> phù hợp.
+              </p>
+            </div>
+            <div class="project-title-container">
+              <h3 class="project-title">Everon</h3>
+            </div>
+          </div>
+
+          <div class="media-grid mt-10">
+            <div class="media-placeholder">
+              <div class="media-box">
+                <img src="public/everon-left.jpg" alt="Phần pitching / proposal" class="media-img">
+              </div>
+              <div class="media-caption">Phần pitching / proposal</div>
+            </div>
+            <div class="media-placeholder">
+              <div class="media-box">
+                <img src="public/everon-right.jpg" alt="Ảnh nhóm cuộc thi Everon" class="media-img">
+              </div>
+              <div class="media-caption">Ảnh nhóm cuộc thi Everon</div>
+            </div>
+          </div>
+
+          <div class="framed-grid mt-10">
+            <div class="framed-card">
+              <h4 class="framed-card-title">Bối cảnh</h4>
+              <div class="framed-card-content">
+                <ul class="styled-list">
+                  <li>Everon là thương hiệu lâu đời trong lĩnh vực chăn ga gối đệm</li>
+                  <li>Nhãn hàng mong muốn một <strong>kế hoạch IMC</strong> nhắm hướng đến <strong>tệp khách hàng trẻ</strong></li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="framed-card">
+              <h4 class="framed-card-title">Vấn đề</h4>
+              <div class="framed-card-content">
+                <ul class="styled-list">
+                  <li>Thương hiệu bị coi là <strong>lỗi thời</strong></li>
+                  <li>Bài đăng <strong>chưa được thu hút</strong> với tệp khách hàng mong muốn</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="framed-card centered-card mt-6">
+            <h4 class="framed-card-title">Vị trí</h4>
+            <div class="framed-card-content">
+              <ul class="styled-list">
+                <li><strong>Conceptualization:</strong> Brainstorm các ý tưởng mới, lập kế hoạch cho dự án</li>
+                <li><strong>Pitching</strong> với đại diện của Everon</li>
+                <li><strong>Nghiên cứu</strong> và <strong>phỏng vấn</strong> để tìm insight của khách hàng</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="action-btn-container mt-8">
+            <a href="#" class="action-btn">Link proposal <i data-lucide="external-link" class="icon-sm ml-2"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="contact" class="footer">
+    <div class="container footer-grid">
+      <div class="footer-text fade-up">
+        <h2>Liên hệ</h2>
+        <p>Sẵn sàng kết nối cho các cơ hội về truyền thông, nội dung và tổ chức sự kiện.</p>
+      </div>
+      <div class="footer-links fade-up delay-1">
+        <a href="mailto:tran.yenphi@email.com" class="footer-link">
+          <i data-lucide="mail"></i> tran.yenphi@email.com
+        </a>
+        <a href="tel:(+84) 000 000 000" class="footer-link">
+          <i data-lucide="phone"></i> (+84) 000 000 000
+        </a>
+        <span class="footer-link">
+          <i data-lucide="map-pin"></i> Ho Chi Minh City, Vietnam
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
